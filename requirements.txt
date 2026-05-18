@@ -1,0 +1,9 @@
+streamlit
+pandas
+opencv-python
+numpy
+polars
+PyYAML
+typer
+imageio-ffmpeg
+streamlit-drawable-canvas
